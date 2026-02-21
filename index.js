@@ -1,13 +1,13 @@
 function dijkstra(graph, start) {
-    const distance = {};
-    const visited = new Set();
-    const queue = [start];
+  const distances = {};
+  const visited = new Set();
+  const queue = [start];
 
-    for (const key in object) {
-        if (!Object.hasOwn(object, key)) continue;
-        
-        const element = object[key];
-        
-        
-    }
+  for (const node in graph) {
+    distances[node] = Infinity;
+  }
+
+  distances[start] = 0;
+
+  while(queue.length > 0) {}
 }
